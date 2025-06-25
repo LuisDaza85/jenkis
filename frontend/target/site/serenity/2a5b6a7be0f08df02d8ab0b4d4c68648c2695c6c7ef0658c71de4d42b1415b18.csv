@@ -1,0 +1,4 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Compra de productos en NaturaPiscis","Registrar nuevo productor exitosamente","SUCCESS","2025-06-24T23:11:38.9425546-04:00[America/La_Paz]","0.0","0.11"
+"Edición de producto en NaturaPiscis","Productor edita un producto existente correctamente","SUCCESS","2025-06-24T23:11:39.10471-04:00[America/La_Paz]","0.0","0.17"
+"Registro de usuario en NaturaPiscis","Registrar nuevo productor exitosamente","SUCCESS","2025-06-24T23:11:39.3213029-04:00[America/La_Paz]","0.0","0.07"

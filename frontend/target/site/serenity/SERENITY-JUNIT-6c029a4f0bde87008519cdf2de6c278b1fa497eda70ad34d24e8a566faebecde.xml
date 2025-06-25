@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Compra de productos en NaturaPiscis" skipped="0" tests="2" time="1.91" timestamp="2025-06-24 11:11:37"><testcase name="Productor edita un producto existente correctamente"/><testcase name="Registrar nuevo productor exitosamente"/></testsuite>

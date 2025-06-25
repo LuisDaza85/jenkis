@@ -1,0 +1,7 @@
+steps\CompraProductoSteps.class
+steps\EditarProductoDefinitions.class
+runners\TestRunner.class
+steps\RegistroUsuarioSteps.class
+steps\CompraProductoDefinitions.class
+steps\RegistroUsuarioDefinitions.class
+steps\EditarProductoSteps.class
